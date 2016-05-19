@@ -219,7 +219,8 @@ Note: No hard attachment with Webpack we can also use other :)
 
 # Project Scenario:
 
-1. Project is finished with angular.js
+###Project is finished with angular.js
+
 
 **_ngUpgrade_**
 
@@ -228,7 +229,8 @@ We have **ngUpgrade** for all of you to make it possible to leverage your existi
 
 **ngUpgrade** lets you mix Angular 2 into your existing Angular 1 application. We'll get to take advantage of Angular 2's improved speed and APIs immediately as we replace components a bit at a time over the course of our releases. 
 
-2. Project is half build with angular.js
+###Project is half build with angular.js
+
 
 **_ngForward_**
 
@@ -237,7 +239,8 @@ Some teams, with apps that are more sensitive to download size, will want to avo
 For this, we have ngForward which lets us to write Angular 1 applications in the syntax of Angular2. This lets our team get used Angular 2 conventions and styles in our apps today and shorten the distance to doing the full upgrade to Angular 2 when we're ready.
 
 
-3. Project is in starting phase
+###Project is in starting phase
+
 
  Obviously we should go for Angular2
 
